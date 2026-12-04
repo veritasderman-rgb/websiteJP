@@ -1,6 +1,5 @@
 /**
- * Obsah osobního rozcestníku (design „Homepage variace" — varianty 1a/1b/1c).
- * Všechny tři varianty sdílejí tenhle obsah, liší se jen typografií a layoutem.
+ * Obsah osobního rozcestníku (design „Lázeňský deník").
  */
 
 export type UvodArea = {
@@ -21,7 +20,7 @@ export const uvodNav: UvodNavItem[] = [
   { label: 'O mně', href: '/o-mne' },
   { label: 'Veřejná služba', href: '/verejna-sluzba' },
   { label: 'Projekty', href: '/projekty' },
-  { label: 'Produktivita', href: '/produktivita' },
+  { label: 'Školení', href: '/produktivita' },
   { label: 'Tvorba', href: '/tvorba' },
   { label: 'Foto', href: '/foto' },
   { label: 'Kontakt', href: '/kontakt' },
@@ -32,7 +31,7 @@ export const uvodContent = {
   place: 'Mariánské Lázně',
 
   lead:
-    'Narodil jsem se v Mariánských Lázních, tenkrát tu ještě byla nemocnice. Její rušení mě dovedlo ke zdravotnictví — na chvíli až do sněmovny a na ministerstvo. Jinak žiju tady celý život: při škole jsem začínal na hotelové recepci a dnes týmž hotelům vedu marketing. Tohle město miluju.',
+    'Narodil jsem se v Mariánských Lázních, tenkrát tu ještě byla nemocnice. Její rušení mě dovedlo ke zdravotnictví — na chvíli až do sněmovny a na ministerstvo. Jinak tu žiju celý život a tohle město miluju.',
 
   portraitCaption: 'portrét · Aleš Vopat, album JP',
   portraitCaptionShort: 'portrét · Aleš Vopat',
@@ -66,16 +65,16 @@ export const uvodContent = {
       href: '/verejna-sluzba',
     },
     {
-      title: 'Marketing a destinace',
-      text: 'Vedu marketing lázeňského clusteru Ensana. Vedle toho stavím marienbad.com.',
-      cta: 'Podrobně →',
+      title: 'Co stavím',
+      text: 'SkoreZdravotnictvi.cz, Naše Mariánky v přehledech, Víme, co dělat. Většinou proto, že to nikdo jiný neudělal.',
+      cta: 'Projekty →',
       href: '/projekty',
     },
     {
-      title: 'Co stavím',
-      text: 'SkoreZdravotnictvi.cz, datové pipeline, aplikace. Většinou proto, že to nikdo jiný neudělal.',
-      cta: 'Projekty →',
-      href: '/projekty',
+      title: 'AI a data pro obce',
+      text: 'Učím zastupitele, úřady a týmy pracovat s AI a veřejnými daty.',
+      cta: 'Školení →',
+      href: '/produktivita',
     },
     {
       title: 'Time management a GTD',
@@ -97,15 +96,15 @@ export const uvodContent = {
     },
   ] satisfies UvodArea[],
 
-  nowLabel: 'Právě teď — červenec 2026',
+  nowLabel: 'Právě teď — prosinec 2026',
   now: [
-    'Dokončuju sociální publikační vrstvu pro SkoreZdravotnictvi.cz',
-    'Dodělávám kampaň pirátské námořní hry, mise 7–11',
+    'Rozjíždím školení práce s AI a daty pro obce, zastupitele a týmy',
+    'Každý týden vydávám nové číslo Naše Mariánky v přehledech',
   ],
 
   summaryLabel: 'Zkráceně',
   summary:
-    'Začínal jsem ve sněmovně jako asistent poslance, pak jsem vedl resortní tým zdravotnictví u Pirátů a v letech 2022 až 2024 byl náměstkem ministra zdravotnictví. Dneska jsem ve Správní radě VZP. Živí mě marketing lázeňských hotelů, zbytek času stavím datové projekty, školím produktivitu, píšu a fotím.',
+    'Začínal jsem ve sněmovně jako asistent poslance, pak jsem vedl resortní tým zdravotnictví u Pirátů a v letech 2022 až 2024 byl náměstkem ministra zdravotnictví. Dneska jsem ve Správní radě VZP. Živí mě marketing v cestovním ruchu, zbytek času stavím weby z veřejných dat, školím práci s AI a time management, píšu a fotím.',
   cvLabel: 'Celý životopis →',
   cvHref: '/o-mne',
 
