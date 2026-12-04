@@ -3,9 +3,9 @@ import HubPage, { Card, Prose } from '@/components/uvod/HubPage'
 import { produktivita } from '@/lib/hub-content'
 
 export const metadata: Metadata = {
-  title: 'Produktivita',
+  title: 'Školení — AI a time management',
   description:
-    'Školím týmy i jednotlivce v time managementu. Vycházím z Getting Things Done, ale bez její sektářské verze. Napsal jsem k tomu příručku.',
+    'Školím zastupitele, úřady a týmy v práci s AI a veřejnými daty. A time management podle Getting Things Done, bez její sektářské verze.',
   alternates: { canonical: '/produktivita' },
 }
 

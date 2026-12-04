@@ -27,9 +27,9 @@ export const oMne = {
     'Ke zdravotnictví mě přivedlo právě rušení naší nemocnice. Chtěl jsem pochopit, proč se to děje a co se s tím dá dělat. Od roku 2017 jsem dělal asistenta poslanci Petru Třešňákovi, který byl tehdy místopředsedou zdravotnického výboru. Postupně jsem vedl resortní tým zdravotnictví u Pirátů a v roce 2021 jsem jim připravoval volební program pro zdravotnictví. Zdravotnický deník ho tehdy v nezávislé analýze vyhodnotil jako nejlepší mezi kandidujícími stranami.',
     'V letech 2022 až 2024 jsem byl náměstkem ministra zdravotnictví. Měl jsem na starosti veřejné zdraví, péči o matku a dítě a část covidové agendy. Ze všeho, co jsem tam dělal, mi nejvíc zůstaly tři věci. Vláda schválila strategii Baby Friendly Hospital. Vznikla metodika, podle které rodič u hospitalizovaného dítěte není návštěva, a k tomu úprava zákona 372. A do preventivních prohlídek kojenců se dostaly signální výkony ke kojení, což zní jako drobnost, ale znamená to, že se kojení konečně někde eviduje a dá se sledovat.',
     'Vedle toho jsem řídil Centrální řídící tým očkovacích kampaní, zahájil reformu krajských hygienických stanic a rozjížděl síť nemocničních ombudsmanů.',
-    'Dneska jsem ve Správní radě VZP a předsedám správní radě zdejšího symfonického orchestru. V letech 2018 až 2026 jsem byl zastupitelem Mariánských Lázní. Živí mě ale marketing. Vedu ho lázeňským hotelům Ensana — vrátil jsem se vlastně tam, kde jsem začínal. Je to práce o obsazenosti, cenách a o tom, proč sem lidi jezdí.',
+    'Dneska jsem ve Správní radě VZP a předsedám správní radě zdejšího symfonického orchestru. V letech 2018 až 2026 jsem byl zastupitelem Mariánských Lázní. Živí mě ale marketing v cestovním ruchu.',
     'Vystudoval jsem ekonomiku a management na Západočeské univerzitě v Plzni.',
-    'Ve volném čase stavím weby a datové věci. Největší je SkoreZdravotnictvi.cz, kde měřím výkonnost českého zdravotnictví. Čísla o něm existují, jen je nikdo nedával dohromady. Druhý je marienbad.com, portál o Mariánských Lázních pro cizince. Kromě toho školím time management a napsal jsem k tomu příručku.',
+    'Ve volném čase stavím weby a datové věci. Největší je SkoreZdravotnictvi.cz, kde měřím výkonnost českého zdravotnictví. Čísla o něm existují, jen je nikdo nedával dohromady. Další jsou Naše Mariánky v přehledech, kde každý týden skládám z veřejných dat, co se děje v Mariánských Lázních, a Víme, co dělat, web o tom, jak se domácnost připraví na vážnou krizi. Kromě toho školím práci s AI a time management, i pro obce a zastupitele. K time managementu jsem napsal příručku.',
     'Píšu městskou fantasy, cyklus se jmenuje Česká hlídka. Fotím. Dělám dvě hry, vesmírnou strategii a taktiku plachetnic. Cvičím aikidó, běhám, hraju roky stejnou kampaň v Zapomenutých říších a rád testuju dobrou whisky.',
   ],
 
@@ -74,11 +74,11 @@ export const oMne = {
   bios: [
     {
       label: 'Krátká (55 slov)',
-      text: 'Josef Pavlovic byl v letech 2022–2024 náměstkem ministra zdravotnictví. Dnes je členem Správní rady VZP ČR a předsedou správní rady symfonického orchestru v Mariánských Lázních, kde byl v letech 2018–2026 zastupitelem. Živí ho marketing lázeňských hotelů Ensana. Ve volném čase staví SkoreZdravotnictvi.cz, portál o výkonnosti českého zdravotnictví, a školí time management.',
+      text: 'Josef Pavlovic byl v letech 2022–2024 náměstkem ministra zdravotnictví. Dnes je členem Správní rady VZP ČR a předsedou správní rady symfonického orchestru v Mariánských Lázních, kde byl v letech 2018–2026 zastupitelem. Živí ho marketing v cestovním ruchu. Ve volném čase staví SkoreZdravotnictvi.cz, portál o výkonnosti českého zdravotnictví, a školí práci s AI a time management.',
     },
     {
       label: 'Střední (160 slov)',
-      text: 'Josef Pavlovic dělá zdravotní politiku od roku 2017. Začínal jako asistent poslance Petra Třešňáka, tehdy místopředsedy zdravotnického výboru. Potom vedl resortní tým zdravotnictví u Pirátů a připravoval jejich volební program pro zdravotnictví; analýza Zdravotnického deníku ho v roce 2021 vyhodnotila jako nejlepší mezi kandidujícími stranami.\n\nV letech 2022 až 2024 byl náměstkem ministra zdravotnictví. Měl na starosti veřejné zdraví, péči o matku a dítě a část covidové agendy. Za jeho působení vláda schválila strategii Baby Friendly Hospital a vznikla metodika, podle které rodič u hospitalizovaného dítěte není návštěva.\n\nDnes je ve Správní radě VZP ČR a předsedá správní radě Západočeského symfonického orchestru. V letech 2018–2026 byl zastupitelem Mariánských Lázní. Živí ho marketing, vede ho lázeňským hotelům Ensana. Mimo práci staví SkoreZdravotnictvi.cz a marienbad.com, školí time management, píše a fotí.',
+      text: 'Josef Pavlovic dělá zdravotní politiku od roku 2017. Začínal jako asistent poslance Petra Třešňáka, tehdy místopředsedy zdravotnického výboru. Potom vedl resortní tým zdravotnictví u Pirátů a připravoval jejich volební program pro zdravotnictví; analýza Zdravotnického deníku ho v roce 2021 vyhodnotila jako nejlepší mezi kandidujícími stranami.\n\nV letech 2022 až 2024 byl náměstkem ministra zdravotnictví. Měl na starosti veřejné zdraví, péči o matku a dítě a část covidové agendy. Za jeho působení vláda schválila strategii Baby Friendly Hospital a vznikla metodika, podle které rodič u hospitalizovaného dítěte není návštěva.\n\nDnes je ve Správní radě VZP ČR a předsedá správní radě Západočeského symfonického orchestru. V letech 2018–2026 byl zastupitelem Mariánských Lázní. Živí ho marketing v cestovním ruchu. Mimo práci staví SkoreZdravotnictvi.cz a další weby z veřejných dat, školí práci s AI a time management, píše a fotí.',
     },
   ],
 }
@@ -354,16 +354,19 @@ export const projekty = {
       ],
     },
     {
-      title: 'marienbad.com',
-      status: 'Už běží',
-      // Apex doména; www.marienbad.com nemá platný certifikát.
-      url: 'https://marienbad.com',
-      text: 'Redakční portál o Mariánských Lázních pro německy mluvící a mezinárodní návštěvníky. Nejedná se o katalog ubytování, prostě texty o tom, proč k nám přijet, co tu vidět a zažít.',
+      title: 'Naše Mariánky v přehledech',
+      status: 'Běží',
+      url: 'https://marianky.vercel.app',
+      text: 'Veřejný přehled dění v Mariánských Lázních. Jednou týdně vyjde číslo o tom, co se ve městě stalo: radnice, peníze, městské firmy, akce, média. Vedle toho web drží prohledávatelný archiv. Je pro lidi, kteří se o město zajímají, ale nemají čas procházet úřední desku, usnesení rady a registr smluv.',
+      extra: [
+        'Pod tím leží přes 13 tisíc bodů usnesení od roku 2012, přes 12 tisíc hlasování, skoro 7 tisíc smluv městského holdingu a rozpočet z Monitoru státní pokladny od roku 2010. Usnesení, smlouvy a peníze jsou propojené, takže je vidět, co rada schválila a kam pak šly peníze.',
+      ],
     },
     {
-      title: 'Ensana Mariánské Lázně',
-      status: 'Práce',
-      text: 'Marketing clusteru lázeňských hotelů: kampaně, věrnostní program, obsah ve čtyřech jazycích, strategie.',
+      title: 'Víme, co dělat',
+      status: 'Běží',
+      url: 'https://vimecodelat.cz',
+      text: 'Nezávislý web o tom, jak se domácnost připraví na vážnou krizi, včetně možného vojenského konfliktu na východní hranici NATO, a jak se ubránit manipulaci. Navazuje na státní 72h.gov.cz a přidává scénáře a příběhy.',
     },
     {
       title: 'NakedTruth',
@@ -421,8 +424,10 @@ export const projekty = {
 /* ------------------------------------------------------------ Produktivita */
 
 export const produktivita = {
-  title: 'Školím lidi zvládat práci tak, aby jim nepřerostla přes hlavu',
+  title: 'Školím práci s AI a time management',
   body: [
+    'Zastupitelům, úřadům a týmům ukazuju, jak s AI pracovat s veřejnými daty: usneseními, smlouvami, rozpočtem a zápisy. Na konci si každý odnese něco, co funguje na jeho vlastní agendě. Příklady jsou weby, které sám stavím, třeba SkoreZdravotnictvi.cz nebo Naše Mariánky v přehledech.',
+    'Druhá polovina je time management.',
     'Vycházím z metody Getting Things Done, ale bez její sektářské verze. Cílem není mít dokonalý systém, ale mít volnou hlavu.',
     'Ke kurzu patří návody na konkrétní nástroje: Todoist, OneNote, Google Workspace, Notion. Vybírám podle toho, v čem lidi už pracují, ne podle toho, co je zrovna v módě.',
     'Napsal jsem k tomu příručku produktivity, kterou dostane každý účastník.',
@@ -430,6 +435,12 @@ export const produktivita = {
     'Školím týmy i jednotlivce. Pokud vás to zajímá, napište mi.',
   ],
   items: [
+    {
+      title: 'Školení pro obce a zastupitele',
+      status: 'Nabízím',
+      url: 'https://produktivni.cz/skoleni/obce',
+      text: 'AI a veřejná data pro zastupitelstva a úřady. Workshop, víkendový kurz „postav si datový web“, nebo datový web pro obec na klíč.',
+    },
     {
       // Popis je převzatý z toho, jak se web sám prezentuje, ne domyšlený.
       title: 'Produktivní.cz',
