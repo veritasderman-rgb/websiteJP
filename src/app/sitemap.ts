@@ -1,8 +1,9 @@
 import { MetadataRoute } from 'next'
 import { createReader } from '@keystatic/core/reader'
 import keystaticConfig from '../../keystatic.config'
+import { SITE_URL } from '@/lib/site'
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || 'https://josefpavlovic.cz'
+const BASE = SITE_URL
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Osobní web
