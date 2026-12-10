@@ -7,9 +7,10 @@ import SiteOnly from '@/components/SiteOnly'
 import GoogleAnalyticsConsent from '@/components/GoogleAnalyticsConsent'
 import { CONSENT_DEFAULT_SCRIPT } from '@/lib/consent'
 import './globals.css'
+import { SITE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://josefpavlovic.cz'),
+  metadataBase: new URL(SITE_URL),
   title: {
     template: '%s | Josef Pavlovic',
     default: 'Josef Pavlovic — Svatební & Fine Art Fotograf',
