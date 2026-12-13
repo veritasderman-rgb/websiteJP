@@ -33,6 +33,15 @@ export const uvodContent = {
   lead:
     'Narodil jsem se v Mariánských Lázních, tenkrát tu ještě byla nemocnice. Její rušení mě dovedlo ke zdravotnictví — na chvíli až do sněmovny a na ministerstvo. Jinak tu žiju celý život a tohle město miluju.',
 
+  /** Krátká věta v úvodu nad fotkou; dlouhý `lead` jde až pod ni. */
+  tagline:
+    'Zdravotnictví, veřejná data, školení a fotografie. Narodil jsem se v Mariánských Lázních a žiju tu celý život.',
+  heroLinks: [
+    { label: 'Celý životopis →', href: '/o-mne' },
+    { label: 'Školení →', href: '/produktivita' },
+  ],
+  heroCaption: 'Ferdinandova kolonáda',
+
   portraitCaption: 'portrét · Aleš Vopat, album JP',
   portraitCaptionShort: 'portrét · Aleš Vopat',
   portraitCredit: 'Foto Aleš Vopat, 2024',
@@ -96,6 +105,20 @@ export const uvodContent = {
     },
   ] satisfies UvodArea[],
 
+  areasLabel: 'Co dělám',
+
+  /** Dvojice fotek v pásu Fotografie pod dlaždicemi. */
+  fotoPair: [
+    {
+      src: '/media/portfolio/images/architektura/001-21734062084-5da9ac0969-k.webp',
+      alt: 'Stojan pramene v bílém dřevěném pavilonu, z kohoutků teče voda',
+    },
+    {
+      src: '/media/portfolio/images/architektura/004-dji-0756-hdr-pano-2.webp',
+      alt: 'Letecký pohled na zasněžený zámek s nádvořím a dlouhými stíny stromů',
+    },
+  ],
+
   nowLabel: 'Právě teď — prosinec 2026',
   now: [
     'Rozjíždím školení práce s AI a daty pro obce, zastupitele a týmy',
@@ -103,6 +126,7 @@ export const uvodContent = {
   ],
 
   summaryLabel: 'Zkráceně',
+  summaryTitle: 'Sněmovna, ministerstvo, pojišťovna. A pořád Mariánky.',
   summary:
     'Začínal jsem ve sněmovně jako asistent poslance, pak jsem vedl resortní tým zdravotnictví u Pirátů a v letech 2022 až 2024 byl náměstkem ministra zdravotnictví. Dneska jsem ve Správní radě VZP. Živí mě marketing v cestovním ruchu, zbytek času stavím weby z veřejných dat, školím práci s AI a time management, píšu a fotím.',
   cvLabel: 'Celý životopis →',

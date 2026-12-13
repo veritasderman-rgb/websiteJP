@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import VariantA from '@/components/uvod/VariantA'
+import VariantScroll from '@/components/uvod/VariantScroll'
 import { uvodContent } from '@/lib/uvod-content'
 
 export const metadata: Metadata = {
@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 export const revalidate = false
 
 export default function HomePage() {
-  return <VariantA />
+  return <VariantScroll />
 }
