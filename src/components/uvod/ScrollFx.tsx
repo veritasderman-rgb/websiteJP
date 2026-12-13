@@ -39,6 +39,9 @@ export default function ScrollFx() {
     let vh = window.innerHeight
     let gutter = 24
     let top0 = 0
+    // Na nízkém okně (telefon na šířku) se text a fotka do jedné obrazovky
+    // nevejdou — úvod se pak nepřipíná a fotka jde normálně pod text.
+    let heroStatic = false
     // `y` je vyhlazená poloha, `sy` skutečná — rozdíl dělá ten plynulý dojezd.
     let y = window.scrollY
     let sy = window.scrollY
@@ -46,11 +49,19 @@ export default function ScrollFx() {
 
     const measure = () => {
       vh = window.innerHeight
-      if (frame && text && pin) {
-        frame.style.left = ''
-        frame.style.right = ''
+      if (hero && frame && text && pin && img) {
+        hero.style.height = ''
+        for (const el of [pin, frame, img, text]) el.removeAttribute('style')
         gutter = parseFloat(getComputedStyle(frame).left) || 0
-        top0 = Math.min(text.offsetHeight + 28, pin.offsetHeight * 0.72)
+        heroStatic = text.offsetHeight + 28 > vh * 0.72
+        if (heroStatic) {
+          hero.style.height = 'auto'
+          pin.style.cssText = 'position:static;height:auto'
+          frame.style.cssText = `position:relative;inset:auto;height:56vh;margin:40px ${gutter}px 0`
+          img.style.transform = 'none'
+        } else {
+          top0 = text.offsetHeight + 28
+        }
       }
     }
 
@@ -59,7 +70,7 @@ export default function ScrollFx() {
       const doc = document.documentElement.scrollHeight - vh
       if (bar) bar.style.transform = `scaleX(${clamp(y / Math.max(1, doc))})`
 
-      if (hero && pin && text && frame && img) {
+      if (!heroStatic && hero && pin && text && frame && img) {
         const start = hero.offsetTop
         const e = ease(clamp((y - start) / Math.max(1, hero.offsetHeight - pin.offsetHeight)))
         frame.style.top = `${top0 * (1 - e)}px`
