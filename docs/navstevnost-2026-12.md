@@ -2,7 +2,8 @@
 
 Podklad: Vercel Web Analytics (projekt `website-jp`) a Google Search Console (služba s předponou
 `https://www.josefpavlovic.cz/`, účet veritasderman@gmail.com), staženo ručně 13. 12. 2026 v rámci srovnání všech
-Josefových webů. Google Analytics web nemá.
+Josefových webů. Web má nasazené Google Analytics 4 (`G-2S72BHM3Z5` v `src/app/layout.tsx`, načítá se až po souhlasu),
+ale property jsem na účtech veritasderman@gmail.com ani josef@josefpavlovic.cz nenašel, proto GA data v rozboru nejsou.
 
 ## Jak číst čísla
 
@@ -95,8 +96,9 @@ Josefových webů. Google Analytics web nemá.
 
 1. **Přidat sekci „Aktuálně“ nebo „Komentáře“.** Stačí odkazy na podepsané komentáře na skorezdravotnictvi.cz
    a další výstupy s datem. Web pak žije, Google ho častěji prochází a návštěvník vidí, čemu se teď věnuješ.
-2. **Stránka „Přednášky a školení“.** Nabídka AI školení (pro zastupitele, asistenty, think tanky), ukázky
-   vystoupení (Kompas 2026), formát, délka, kontakt. Dnes takovou poptávku web neobslouží.
+2. **Doplnit stránku Školení (/produktivita).** Nabídka AI workshopů pro obce a zastupitele s odkazem na
+   produktivni.cz už tam je. Chybí ukázky vystoupení (Kompas 2026), formát a délka a přímý kontakt nebo
+   formulář přímo na stránce.
 3. **Mediální stránka.** Krátký (2–3 věty) a delší medailonek, portrét ke stažení, aktuální funkce. Šetří čas
    novinářům i pořadatelům a sjednotí, jak tě představují.
 4. **Úvodní stránka: aktuální funkce a jedna věta, čemu se věnuješ.** 198 návštěvníků začíná na úvodu, polovina
@@ -115,5 +117,7 @@ Josefových webů. Google Analytics web nemá.
 
 6. **Odeslat sitemapu v Search Console** (`https://www.josefpavlovic.cz/sitemap.xml`) a zvážit doménovou službu
    `josefpavlovic.cz` místo služby s předponou (pokryje i dnd.josefpavlovic.cz a varianty bez www).
-7. **Vyhodnotit za 3 měsíce** (polovina března 2027): dotazy na jméno v Search Console, návštěvníci
+7. **Dohledat GA4 property `G-2S72BHM3Z5`.** Na účtech veritasderman@gmail.com ani josef@josefpavlovic.cz není.
+   Najít účet, pod kterým vznikla, a přidat přístup veritasderman@gmail.com, aby šla čísla porovnávat s ostatními weby.
+8. **Vyhodnotit za 3 měsíce** (polovina března 2027): dotazy na jméno v Search Console, návštěvníci
    z Googlu, podíl návštěv nové sekce Aktuálně.
