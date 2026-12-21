@@ -32,7 +32,7 @@ let cached: Map<string, PhotoMeta> | null = null
 
 function loadManifest(): Map<string, PhotoMeta> {
   if (cached) return cached
-  const file = path.join(process.cwd(), 'public/media/portfolio/manifest.json')
+  const file = path.join(process.cwd(), 'src/data/portfolio-manifest.json')
   const map = new Map<string, PhotoMeta>()
   try {
     const raw = fs.readFileSync(file, 'utf8')
