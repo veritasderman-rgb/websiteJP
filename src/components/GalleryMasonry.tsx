@@ -35,6 +35,7 @@ export default function GalleryMasonry({ images }: GalleryMasonryProps) {
     width: img.width,
     height: img.height,
     description: img.caption,
+    thumbnail: img.thumb,
   }))
 
   return (
