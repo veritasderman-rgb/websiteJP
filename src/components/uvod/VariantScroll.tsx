@@ -12,8 +12,6 @@ import { HubFooter, HubHeader, ACCENT, MUTED, PAPER, RULE } from './HubChrome'
  * papír #FAF9F6, hairline linky) — stejný jako na podstránkách rozcestníku.
  * Pohyb obstarává `ScrollFx` přes atributy `data-fx-*`; výchozí stav v CSS je
  * kompletní stránka, takže bez JS ani při „omezit pohyb" nic nechybí.
- *
- * Původní statická verze je ve `VariantA` — stačí ji vrátit v (home)/page.tsx.
  */
 
 const SERIF = 'font-[family-name:var(--font-source-serif)]'
@@ -160,7 +158,7 @@ export default function VariantScroll() {
         </div>
       </section>
 
-      {/* Oblasti — stejná dlaždicová mřížka jako ve VariantA */}
+      {/* Oblasti — dlaždicová mřížka */}
       <section style={{ borderBottom: `1px solid ${RULE}` }}>
         <p className={`${EYEBROW} px-6 pt-12 pb-5 md:px-10`} style={{ color: MUTED }}>
           {c.areasLabel}
