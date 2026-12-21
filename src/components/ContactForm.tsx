@@ -63,7 +63,7 @@ export default function ContactForm({ contactEmail }: ContactFormProps) {
     watch,
     formState: { errors },
   } = useForm<FormData>({
-    resolver: zodResolver(schema) as any,
+    resolver: zodResolver(schema),
     defaultValues: {
       typPoptavky: 'svatba',
       gdpr: false,
