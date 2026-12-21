@@ -82,6 +82,8 @@ export default function Navigation() {
           {/* Hamburger */}
           <button
             aria-label={menuOpen ? 'Zavřít menu' : 'Otevřít menu'}
+            aria-expanded={menuOpen}
+            aria-controls="mobilni-menu"
             onClick={() => setMenuOpen((o) => !o)}
             className={`md:hidden flex flex-col gap-1.5 p-2 transition-colors ${textColor}`}
           >
@@ -94,6 +96,8 @@ export default function Navigation() {
 
       {/* Mobile fullscreen overlay */}
       <div
+        id="mobilni-menu"
+        inert={!menuOpen}
         className={`fixed inset-0 z-50 bg-white flex flex-col items-center justify-center transition-opacity duration-300 ${
           menuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}

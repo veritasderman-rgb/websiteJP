@@ -56,6 +56,13 @@ body {
   animation: scrollBounce 1.5s ease-in-out infinite;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .animate-kenburns,
+  .animate-scroll-bounce {
+    animation: none;
+  }
+}
+
 .yarl__root {
   --yarl__color_backdrop: rgba(0, 0, 0, 0.95);
 }
