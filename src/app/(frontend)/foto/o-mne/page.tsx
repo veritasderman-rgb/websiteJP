@@ -41,7 +41,7 @@ export default async function OmnePage() {
                   src={aboutImage}
                   alt="Josef Pavlovic — Fotograf"
                   fill
-                  priority
+                  preload
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />

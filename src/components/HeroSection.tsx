@@ -24,7 +24,7 @@ export default function HeroSection({
           src={imageSrc}
           alt={imageAlt}
           fill
-          priority
+          preload
           quality={90}
           className="object-cover"
           sizes="100vw"

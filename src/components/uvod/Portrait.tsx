@@ -38,7 +38,7 @@ export default function Portrait({
           src={PORTRAIT_SRC}
           alt={`${uvodContent.name} — portrét`}
           fill
-          priority={priority}
+          preload={priority}
           className="object-cover"
           sizes={sizes}
         />
