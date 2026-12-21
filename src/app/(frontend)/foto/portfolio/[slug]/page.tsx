@@ -39,12 +39,12 @@ export default async function GalleryPage({ params }: { params: Promise<{ slug: 
 
   const images = (gallery.images || [])
     .filter((item) => !!item.image)
-    .map((item) => {
+    .map((item, index, all) => {
       const src = item.image as string
       const meta = getPhotoMeta(src)
       return {
         src,
-        alt: gallery.title,
+        alt: item.caption || `${gallery.title}, fotografie ${index + 1} z ${all.length}`,
         caption: item.caption || '',
         thumb: meta?.thumb,
         width: meta?.width,
