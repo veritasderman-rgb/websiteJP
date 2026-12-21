@@ -7,7 +7,7 @@ export const playfair = Playfair_Display({
 })
 
 export const dmSans = DM_Sans({
-  subsets: ['latin'],
+  subsets: ['latin', 'latin-ext'],
   variable: '--font-sans',
   display: 'swap',
 })

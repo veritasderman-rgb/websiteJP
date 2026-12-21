@@ -13,7 +13,8 @@ const EXTENSIONS = new Set(['.ts', '.tsx', '.yaml', '.yml', '.json'])
 
 // Odkaz na médium: /media/ a pak znaky cesty. Konec odkazu je uvozovka,
 // závorka, mezera, šablonový znak apod.; query a fragment se odřezávají.
-const MEDIA_REF = /(?<![\w/.])\/media\/[^\s"'`<>(){}\[\],;\\]*/g
+// Začátek interpolace `${` se bere jako součást odkazu, aby šlo dynamickou cestu poznat.
+const MEDIA_REF = /(?<![\w/.])\/media\/(?:\$\{|[^\s"'`<>(){}\[\],;\\])*/g
 
 async function walk(dir) {
   const out = []

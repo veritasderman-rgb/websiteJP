@@ -89,12 +89,13 @@ export default async function PortfolioPage() {
                         18+
                       </span>
                     )}
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-end p-5 opacity-0 group-hover:opacity-100">
+                    {/* Jen vizuální překryv; nadpis pro čtečky je pod kartou. */}
+                    <div aria-hidden className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-end p-5 opacity-0 group-hover:opacity-100">
                       <div>
                         <p className="text-white/70 text-xs tracking-[0.15em] uppercase font-sans mb-1">
                           {categoryLabels[entry.category] || entry.category}
                         </p>
-                        <h2 className="text-white font-display text-xl font-light">{entry.title}</h2>
+                        <p className="text-white font-display text-xl font-light">{entry.title}</p>
                       </div>
                     </div>
                   </div>
