@@ -10,6 +10,9 @@ import { config, collection, fields, singleton } from '@keystatic/core'
  * pokud je nastavené KEYSTATIC_GITHUB_CLIENT_ID, jinak `local`) a vloží ho do
  * serverového i klientského kódu, takže obě strany dojdou ke stejnému výsledku.
  * Do prohlížeče se dostane jen tahle jedna hodnota, žádný klíč.
+ *
+ * Produkční build na Vercelu (VERCEL_ENV=production) bez KEYSTATIC_GITHUB_CLIENT_ID
+ * next.config.ts zastaví chybou, aby se administrace tiše nepřepnula na `local`.
  */
 const useGithub = process.env.NEXT_PUBLIC_KEYSTATIC_STORAGE === 'github'
 
