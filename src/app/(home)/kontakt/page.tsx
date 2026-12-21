@@ -59,7 +59,7 @@ export default function KontaktPage() {
                 alt={f.popis}
                 width={1600}
                 height={1067}
-                priority={i === 0}
+                preload={i === 0}
                 sizes="(max-width: 640px) 100vw, 20rem"
                 className="h-auto w-full"
                 style={{ border: `1px solid ${RULE}` }}

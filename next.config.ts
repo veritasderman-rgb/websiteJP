@@ -65,6 +65,9 @@ const nextConfig: NextConfig = {
     ]
   },
   images: {
+    // AVIF pro prohlížeče, které ho umí, jinak WebP (rozhoduje hlavička Accept,
+    // pořadí v poli určuje přednost). `deviceSizes` zůstávají výchozí.
+    formats: ['image/avif', 'image/webp'],
     // Hero fotka se servíruje v kvalitě 90; od Next 16 musí být každá použitá
     // hodnota `quality` vyjmenovaná tady.
     qualities: [75, 90],

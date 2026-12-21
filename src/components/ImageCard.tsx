@@ -56,7 +56,7 @@ export default function ImageCard({
         height={h}
         className="w-full h-full object-cover transform-gpu transition-transform duration-500 ease-out group-hover:scale-[1.03]"
         sizes={sizes}
-        priority={priority}
+        preload={priority}
       />
       {caption && (
         <figcaption className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent px-4 py-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">

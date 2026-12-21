@@ -39,7 +39,7 @@ export default function OMnePage() {
             alt={oMne.portret.alt}
             width={1400}
             height={933}
-            priority
+            preload
             sizes="(max-width: 768px) 100vw, 21rem"
             className="h-auto w-full"
             style={{ border: `1px solid ${RULE}` }}

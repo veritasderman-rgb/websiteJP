@@ -85,7 +85,7 @@ export default function VariantScroll() {
                   src={c.fotoTeaser.image}
                   alt={c.fotoTeaser.alt}
                   fill
-                  priority
+                  preload
                   quality={90}
                   className="object-cover object-[50%_40%]"
                   sizes="100vw"
